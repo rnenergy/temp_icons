@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 511 511" style="enable-background:new 0 0 511 511;" xml:space="preserve" width="512" height="512">
+<g id="Outline_00000097488337622037278960000009599010334213666746_">
+	<g>
+		<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;stroke-dasharray:370,15,260,15,600,15;" d="&#10;&#9;&#9;&#9;M70.5,47.5h-23c-22.091,0-40,17.909-40,40v376c0,22.091,17.909,40,40,40h416c22.091,0,40-17.909,40-40v-376&#10;&#9;&#9;&#9;c0-22.091-17.909-40-40-40h-23"/>
+		<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M90.5,89.5L90.5,89.5c-11.046,0-20-8.954-20-20&#10;&#9;&#9;&#9;v-42c0-11.046,8.954-20,20-20h0c11.046,0,20,8.954,20,20v42C110.5,80.546,101.546,89.5,90.5,89.5z"/>
+		<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M200.5,89.5L200.5,89.5&#10;&#9;&#9;&#9;c-11.046,0-20-8.954-20-20v-42c0-11.046,8.954-20,20-20h0c11.046,0,20,8.954,20,20v42C220.5,80.546,211.546,89.5,200.5,89.5z"/>
+		<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M310.5,89.5L310.5,89.5&#10;&#9;&#9;&#9;c-11.046,0-20-8.954-20-20v-42c0-11.046,8.954-20,20-20h0c11.046,0,20,8.954,20,20v42C330.5,80.546,321.546,89.5,310.5,89.5z"/>
+		<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M420.5,89.5L420.5,89.5&#10;&#9;&#9;&#9;c-11.046,0-20-8.954-20-20v-42c0-11.046,8.954-20,20-20h0c11.046,0,20,8.954,20,20v42C440.5,80.546,431.546,89.5,420.5,89.5z"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="110.5" y1="47.5" x2="180.5" y2="47.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="220.5" y1="47.5" x2="290.5" y2="47.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="7.5" y1="147.5" x2="503.5" y2="147.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="330.5" y1="47.5" x2="400.5" y2="47.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="47.5" y1="443.5" x2="32.5" y2="443.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="463.5" y1="207.5" x2="478.5" y2="207.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="77.5" y1="473.5" x2="62.5" y2="473.5"/>
+		<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="433.5" y1="177.5" x2="448.5" y2="177.5"/>
+		<g>
+			<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M314.5,443.5v-84h28.75&#10;&#9;&#9;&#9;&#9;c11.736,0,21.25,9.514,21.25,21.25v0c0,11.736-9.514,21.25-21.25,21.25H314.5"/>
+			<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M344.5,402l6.99,5.492&#10;&#9;&#9;&#9;&#9;c6.635,5.214,10.51,13.185,10.51,21.624V443.5"/>
+		</g>
+		<g>
+			<polyline style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" points="202.5,435.5 152.5,435.5 152.5,359.5 &#10;&#9;&#9;&#9;&#9;202.5,359.5 &#9;&#9;&#9;"/>
+			<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="152.5" y1="397.5" x2="202.5" y2="397.5"/>
+		</g>
+		<g>
+			<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M280.5,443.5v-59c0-13.807-11.193-25-25-25h0&#10;&#9;&#9;&#9;&#9;c-13.807,0-25,11.193-25,25v59"/>
+			<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="230.5" y1="417" x2="280.5" y2="417"/>
+		</g>
+		<g>
+			<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M68.5,351.5v25c0,13.807,11.193,25,25,25h0&#10;&#9;&#9;&#9;&#9;c13.807,0,25-11.193,25-25v-25"/>
+			<line style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" x1="93.5" y1="401.5" x2="93.5" y2="443.5"/>
+		</g>
+		<polygon style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" points="255.5,187.863 275.586,228.562 &#10;&#9;&#9;&#9;320.5,235.088 288,266.768 295.672,311.5 255.5,290.38 215.328,311.5 223,266.768 190.5,235.088 235.414,228.562 &#9;&#9;"/>
+		<g>
+			<path style="fill:none;stroke:#000000;stroke-width:15;stroke-miterlimit:10;" d="M454.5,359.5h-36c-10.493,0-19,8.507-19,19v0&#10;&#9;&#9;&#9;&#9;c0,10.493,8.507,19,19,19h12c10.493,0,19,8.507,19,19v0c0,10.493-8.507,19-19,19h-36"/>
+		</g>
+	</g>
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>

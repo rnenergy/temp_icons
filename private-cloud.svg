@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="Capa_1" x="0px" y="0px" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512;" xml:space="preserve" width="512" height="512">
+<g>
+	<g>
+		
+			<path id="XMLID_117_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" d="&#10;&#9;&#9;&#9;M135.514,330.694h-18.335c-44.621,0-81.592-35.645-82.074-80.266c-0.412-39.37,27.221-72.364,64.151-80.246&#10;&#9;&#9;&#9;c7.972-62.042,60.988-109.977,125.189-109.977c37.402,0,71.009,16.276,94.113,42.121c12.752-9.469,28.536-15.071,45.645-15.071&#10;&#9;&#9;&#9;c42.322,0,76.632,34.32,76.632,76.642c0,8.615-1.446,16.899-4.077,24.64c24.8,14.546,40.903,41.589,40.113,72.374&#10;&#9;&#9;&#9;c-1.114,39.029-33.777,69.784-72.826,69.784h-27.552"/>
+		
+			<rect id="XMLID_116_" x="135.514" y="220.857" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" width="240.98" height="80.327"/>
+		
+			<line id="XMLID_115_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="175.677" y1="261.02" x2="296.167" y2="261.02"/>
+		
+			<line id="XMLID_114_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="336.33" y1="261.02" x2="336.33" y2="261.02"/>
+		
+			<rect id="XMLID_111_" x="135.514" y="301.184" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" width="240.98" height="80.326"/>
+		
+			<line id="XMLID_107_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="175.677" y1="341.347" x2="296.167" y2="341.347"/>
+		
+			<line id="XMLID_99_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="336.33" y1="341.347" x2="336.33" y2="341.347"/>
+		
+			<line id="XMLID_98_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" x1="256.003" y1="381.51" x2="256.003" y2="461.837"/>
+		
+			<ellipse id="XMLID_92_" transform="matrix(0.2298 -0.9732 0.9732 0.2298 -271.8406 620.3516)" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" cx="256.003" cy="481.918" rx="20.082" ry="20.082"/>
+		
+			<ellipse id="XMLID_91_" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -220.2023 432.2213)" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" cx="411.636" cy="481.918" rx="20.082" ry="20.082"/>
+		
+			<polyline id="XMLID_89_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;&#9;331.31,381.51 331.31,421.673 411.636,421.673 411.636,461.837 &#9;&#9;"/>
+		
+			<ellipse id="XMLID_88_" transform="matrix(0.9871 -0.1602 0.1602 0.9871 -75.8986 22.3004)" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" cx="100.371" cy="481.918" rx="20.082" ry="20.082"/>
+		
+			<polyline id="XMLID_76_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;&#9;180.697,381.51 180.697,421.673 100.371,421.673 100.371,461.837 &#9;&#9;"/>
+		
+			<polyline id="XMLID_75_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;&#9;361.432,87.314 361.432,30.082 421.677,30.082 &#9;&#9;"/>
+		
+			<ellipse id="XMLID_74_" transform="matrix(0.7071 -0.7071 0.7071 0.7071 108.1172 321.1812)" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" cx="441.759" cy="30.082" rx="20.082" ry="20.082"/>
+		
+			<polyline id="XMLID_72_" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" points="&#10;&#9;&#9;&#9;90.33,30.082 150.575,30.082 150.575,84.081 &#9;&#9;"/>
+		
+			<ellipse id="XMLID_71_" transform="matrix(0.9732 -0.2298 0.2298 0.9732 -5.0321 16.9445)" style="fill:none;stroke:#000000;stroke-width:20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;" cx="70.248" cy="30.082" rx="20.082" ry="20.082"/>
+	</g>
+</g>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</svg>
